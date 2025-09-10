@@ -1,0 +1,19 @@
+npm i express cors bcrypt jsonwebtoken
+npm i nodemon -D
+
+// prisma setup
+// npm install prisma --save-dev
+1. npm install prisma -D
+2. npx prisma init --datasource-provider sqlite --output ../generated/prisma
+3. npx prisma migrate dev --name init
+
+npm i @faker-js/faker -D
+
+npx prisma studio
+
+
+// project code setup
+https://github.com/eimg/spata
+
+DELETE FROM user;
+
